@@ -2,7 +2,7 @@
 
 CS undergraduate working on AI infrastructure, compiler optimization and agent systems.
 
-[Personal website](https://mersolceil.top/) · [LLVM/MLIR roadmap](https://mersolceil.top/llvm-roadmap.html)
+[Personal website](https://mersolceil.top/)
 
 ### Open-source contributions
 
